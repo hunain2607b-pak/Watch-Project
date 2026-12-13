@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TIME VAULT | Luxury Watches</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+  
+
+    
+
+    <div class="logo-area">
+
+        <!--  logo  -->
+        <img src="Images and videos/time-vault-logo - Copy.svg" alt="Time Vault Logo">
+
+        <div>
+            <h1>TIME VAULT</h1>
+            <p>THE ART OF TIME</p>
+        </div>
+
+    </div>
+
+
+    <!-- HAMBURGER -->
+
+    <div class="hamburger" onclick="toggleMenu()">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <nav id="navMenu">
+
+        <a href="#home" onclick="closeMenu()">Home</a>
+
+        <a href="#collection" onclick="closeMenu()">Collection</a>
+
+        <a href="#about" onclick="closeMenu()">About Us</a>
+
+        <a href="#contact" onclick="closeMenu()">Contact Us</a>
+
+        <a href="#location" onclick="closeMenu()">Location</a>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO VIDEO ================= -->
+
+<section id="home" class="hero">
+<video autoplay muted loop>
+    <source src="Images and videos/small video.mp4">
+</video>
+
+
+    <div class="video-overlay"></div>
+
+
+    <div class="hero-content">
+
+        <p class="small-title">TIME VAULT</p>
+
+        <h2>TIMELESS<br><span>LUXURY</span></h2>
+
+        <p>
+            Where precision meets elegance.
+            Discover watches crafted for those who value time.
+        </p>
+
+        <a href="#collection" class="gold-btn">
+            EXPLORE COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COLLECTION ================= -->
+
+<section id="collection" class="collection">
+
+    <div class="section-heading">
+
+        <p>THE TIME VAULT COLLECTION</p>
+
+        <h2>Choose Your <span>Style</span></h2>
+
+        <div class="line"></div>
+
+    </div>
+
+
+    <!-- CATEGORY BUTTONS -->
+
+    <div class="category-buttons">
+
+        <a href="men.html">MEN COLLECTION</a>
+
+        <a href="women.html">WOMEN COLLECTION</a>
+
+        <a href="kids.html">KIDS COLLECTION</a>
+
+    </div>
+
+
+
+<!-- ================= DETAILS POPUP ================= -->
+
+<div id="detailsModal" class="modal">
+
+    <div class="modal-box">
+
+        <button class="close" onclick="closeDetails()">×</button>
+
+        <p>TIME VAULT</p>
+
+        <h2 id="detailName"></h2>
+
+        <div class="modal-line"></div>
+
+        <h3 id="detailCategory"></h3>
+
+        <h4 id="detailPrice"></h4>
+
+        <p id="detailDescription"></p>
+
+        <button class="gold-btn modal-btn" onclick="closeDetails()">
+            CLOSE
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about">
+    <center>
+
+ 
+
+    <div class="about-content">
+
+        <p>OUR STORY</p>
+
+        <h2>TIME IS THE<br><span>ULTIMATE LUXURY</span></h2>
+
+        <div class="line"></div>
+
+        <p class="about-text">
+
+            Time Vault represents timeless elegance, precision and
+            exceptional craftsmanship. Our collection is designed for
+            individuals who believe that a watch is more than an accessory.
+
+            <br><br>
+
+            It is a statement of personality, achievement and style.
+
+        </p>
+
+    </div>
+   </center>
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact">
+
+    <div class="section-heading">
+
+      
+        <p>GET IN TOUCH</p>
+
+        <h2>Contact <span>Time Vault</span></h2>
+
+        <div class="line"></div>
+
+    </div>
+
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+
+            <h3>Visit Our Outlet</h3>
+
+            <p>
+                Experience the Time Vault collection
+                personally at our luxury outlet.
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <h3>Phone</h3>
+
+            <p>0300-1234567</p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <h3>Email</h3>
+
+            <p>hunain2607b@aptechgdn.net</p>
+
+        </div>
+
+    </div>
+<br><br>
+
+    <!-- ================= CONTACT FORM ================= -->
+<section id=""> 
+
+    <div class="contact-form">
+<center style="color: #d4af37;">
+
+
+        <h3>Send Us a Message</h3>
+        </center>
+<form onsubmit="sendEmail(event)">
+
+    <div class="form-group">
+        <label for="username">Name</label>
+        <input type="text" id="username" placeholder="Your Name" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your Email" required>
+    </div>
+
+     <div class="form-group">
+        <label for="number">Phone Number</label>
+        <input type="number" id="number" placeholder="Your Phone Number" required>
+    </div>
+
+    <div class="form-group">
+        <label for="message"> Product And Address </label>
+        <textarea id="message" placeholder="Your Product and Address mension here" required></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+
+</form>
+
+
+    </div>
+
+
+
+</section>
+
+
+
+<!-- ================= LOCATION ================= -->
+
+<section id="location" class="location">
+
+    <p>TIME VAULT BOUTIQUE</p>
+
+    <h2>Our <span>Location</span></h2>
+
+    <div class="line"></div>
+
+    <p class="location-text">
+
+        YOUR LOCATION HERE
+       
+
+        <br>
+
+        Watch Market M.A Jinnah Road, Karachi 
+
+    </p>
+
+ <a class="gold-btn"
+   href="https://www.google.com/maps/search/?api=1&query=V223+XC6,+Bolton+Market,+Bunder+Quarter,+Karachi"
+   target="_blank">
+    GET DIRECTIONS
+</a>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+
+        <h2>TIME VAULT</h2>
+
+        <p>THE ART OF TIME</p>
+
+    </div>
+
+    <p>© 2026 Time Vault. All Rights Reserved.</p>
+
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+
+<script>
+
+// ================= MENU =================
+
+function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("active");
+}
+
+function closeMenu() {
+    document.getElementById("navMenu").classList.remove("active");
+}
+
+
+// ================= WATCH DETAILS =================
+
+function showDetails(name, category, price, description) {
+
+    document.getElementById("detailName").innerText = name;
+    document.getElementById("detailCategory").innerText = category;
+    document.getElementById("detailPrice").innerText = price;
+    document.getElementById("detailDescription").innerText = description;
+
+    document.getElementById("detailsModal").classList.add("active");
+}
+
+function closeDetails() {
+    document.getElementById("detailsModal").classList.remove("active");
+}
+
+window.onclick = function(event) {
+
+    let modal = document.getElementById("detailsModal");
+
+    if (event.target === modal) {
+        closeDetails();
+    }
+};
+
+
+// ================= LOCAL STORAGE =================
+
+// Page load hone par saved form data wapas lana
+window.addEventListener("DOMContentLoaded", function() {
+
+    let fields = ["username", "email", "number", "message"];
+
+    fields.forEach(function(id) {
+
+        let savedValue = localStorage.getItem("timeVault_" + id);
+
+        if (savedValue !== null) {
+            document.getElementById(id).value = savedValue;
+        }
+
+        // User jo type kare, automatically save hota rahe
+        document.getElementById(id).addEventListener("input", function() {
+
+            localStorage.setItem("timeVault_" + id, this.value);
+
+        });
+
+    });
+
+});
+
+
+// ================= SEND EMAIL =================
+
+function sendEmail(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("username").value;
+    let email = document.getElementById("email").value;
+    let number = document.getElementById("number").value;
+    let message = document.getElementById("message").value;
+
+    let subject = "Message from Time Vault Website";
+
+    let body =
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Phone Number: " + number + "\n\n" +
+        "Message:\n" + message;
+
+    let gmailURL =
+        "https://mail.google.com/mail/?view=cm&fs=1" +
+        "&to=hunain2607b@aptechgdn.net" +
+        "&su=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+
+    window.open(gmailURL, "_blank");
+}
+</script>
+
+
+</body>
+</html>

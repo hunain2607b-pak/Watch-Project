@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Time Vault - Women's Collection</title>
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <!-- ================= WOMEN ================= -->
+
+    <section id="women" class="watch-section">
+
+        <div class="category-title">
+
+            <p>TIME VAULT</p>
+
+            <h2>Women's Collection</h2>
+
+        </div>
+
+
+        <!-- ================= WATCH GRID ================= -->
+
+        <div class="watch-grid">
+
+
+            <!-- ================= WATCH 1 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/w1.jpg"
+                         alt="Time Vault Women's Watch">
+
+                    <span class="premium">PREMIUM</span>
+
+                </div>
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Royal Lady</h3>
+
+                    <h4>PKR 120,000</h4>
+
+                    <button onclick="showDetails(
+                        'Royal Lady',
+                        'Women Collection',
+                        'PKR 120,000',
+                        'Elegant automatic movement, Sapphire crystal, polished luxury case, premium bracelet and sophisticated dial.'
+                    )">
+                        VIEW DETAILS
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- ================= WATCH 2 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/w2.jpg"
+                         alt="Time Vault Women's Watch">
+
+                    <span class="premium">LUXURY</span>
+
+                </div>
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Golden Grace</h3>
+
+                    <h4>PKR 100,000</h4>
+
+                    <button onclick="showDetails(
+                        'Golden Grace',
+                        'Women Collection',
+                        'PKR 100,000',
+                        'Premium gold-tone case, precision quartz movement, scratch-resistant crystal and elegant luxury bracelet.'
+                    )">
+                        VIEW DETAILS
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= WATCH 3 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/w3.jpg"
+                         alt="Time Vault Women's Watch">
+
+                    <span class="premium">EXCLUSIVE</span>
+
+                </div>
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Diamond Elegance</h3>
+
+                    <h4>PKR 80,000</h4>
+
+                    <button onclick="showDetails(
+                        'Diamond Elegance',
+                        'Women Collection',
+                        'PKR 80,000',
+                        'Exclusive luxury design, premium crystal detailing, precision movement, polished case and high-end bracelet.'
+                    )">
+                        VIEW DETAILS
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= WATCH 4 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/w4.jpg"
+                         alt="Time Vault Women's Watch">
+
+                    <span class="premium">SIGNATURE</span>
+
+                </div>
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Celestial Gold</h3>
+
+                    <h4>PKR 120,000</h4>
+
+                    <button onclick="showDetails(
+                        'Celestial Gold',
+                        'Women Collection',
+                        'PKR 120,000',
+                        'Signature luxury timepiece with premium gold finish, elegant dial, precision movement and handcrafted detailing.'
+                    )">
+                        VIEW DETAILS
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= DETAILS MODAL ================= -->
+
+    <div id="detailsModal" class="details-modal">
+
+        <div class="details-box">
+
+            <span class="close" onclick="closeDetails()">
+                &times;
+            </span>
+
+            <p>TIME VAULT</p>
+
+            <h2 id="detailName"></h2>
+
+            <h4 id="detailCategory"></h4>
+
+            <h3 id="detailPrice"></h3>
+
+            <p id="detailDescription"></p>
+
+            <button onclick="closeDetails()">
+                CLOSE
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        function showDetails(name, category, price, description) {
+
+            document.getElementById("detailName").innerText = name;
+
+            document.getElementById("detailCategory").innerText = category;
+
+            document.getElementById("detailPrice").innerText = price;
+
+            document.getElementById("detailDescription").innerText = description;
+
+            document.getElementById("detailsModal").classList.add("active");
+
+        }
+
+
+        function closeDetails() {
+
+            document.getElementById("detailsModal").classList.remove("active");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

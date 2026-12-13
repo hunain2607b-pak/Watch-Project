@@ -1,0 +1,489 @@
+
+/* ===============================
+   TIME VAULT - 
+   PREMIUM EXTERNAL CSS
+   =============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+/* ===============================
+   KIDS SECTION
+   =============================== */
+
+.watch-section {
+    padding: 110px 6%;
+    background:
+        radial-gradient(
+            circle at top,
+            #19140a,
+            #050505 60%
+        );
+}
+
+
+/* ===============================
+   CATEGORY TITLE
+   =============================== */
+
+.category-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.category-title p {
+    color: #d4af37;
+    font-size: 11px;
+    letter-spacing: 6px;
+    margin-bottom: 15px;
+}
+
+.category-title h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 48px;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.category-title h2::after {
+    content: "";
+    display: block;
+
+    width: 70px;
+    height: 2px;
+
+    background: #d4af37;
+
+    margin: 22px auto 0;
+}
+
+
+/* ===============================
+   WATCH GRID
+   =============================== */
+
+.watch-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    max-width: 1500px;
+
+    margin: auto;
+}
+
+
+/* ===============================
+   WATCH CARD
+   =============================== */
+
+.watch-card {
+    background:
+        linear-gradient(
+            145deg,
+            #151515,
+            #080808
+        );
+
+    border: 1px solid rgba(212, 175, 55, 0.18);
+
+    overflow: hidden;
+
+    transition: all 0.5s ease;
+
+    position: relative;
+}
+
+
+/* Premium hover */
+
+.watch-card:hover {
+    transform: translateY(-12px);
+
+    border-color: #d4af37;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.8),
+        0 0 25px rgba(212, 175, 55, 0.12);
+}
+
+
+/* ===============================
+   WATCH IMAGE
+   =============================== */
+
+.watch-image {
+    height: 360px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: #111111;
+}
+
+.watch-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.7s ease;
+}
+
+
+/* Image zoom */
+
+.watch-card:hover .watch-image img {
+    transform: scale(1.08);
+}
+
+
+/* ===============================
+   PREMIUM BADGE
+   =============================== */
+
+.premium {
+    position: absolute;
+
+    top: 18px;
+    left: 18px;
+
+    background: #d4af37;
+
+    color: #000000;
+
+    padding: 8px 13px;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    z-index: 2;
+}
+
+
+/* ===============================
+   WATCH INFORMATION
+   =============================== */
+
+.watch-info {
+    padding: 28px 25px 30px;
+}
+
+.watch-info > p {
+    color: #d4af37;
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 10px;
+}
+
+.watch-info h3 {
+    font-family: 'Cinzel', serif;
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 15px;
+}
+
+.watch-info h4 {
+    color: #d4af37;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 22px;
+}
+
+
+/* ===============================
+   VIEW DETAILS BUTTON
+   =============================== */
+
+/* ================= DETAILS MODAL ================= */
+
+.details-modal {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.88);
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.4s ease;
+}
+
+
+/* MODAL ACTIVE */
+
+.details-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* MODAL BOX */
+
+.details-box {
+    width: 600px;
+    max-width: 100%;
+
+    background: linear-gradient(
+        145deg,
+        #17130a,
+        #080808
+    );
+
+    border: 1px solid #d4af37;
+
+    padding: 50px;
+
+    position: relative;
+
+    text-align: center;
+
+    transform: scale(0.8);
+
+    transition: 0.4s ease;
+
+    box-shadow:
+        0 20px 80px rgba(0, 0, 0, 0.8),
+        0 0 40px rgba(212, 175, 55, 0.15);
+}
+
+
+/* BOX ANIMATION */
+
+.details-modal.active .details-box {
+    transform: scale(1);
+}
+
+
+/* TIME VAULT */
+
+.details-box > p:first-child {
+    color: #d4af37;
+
+    font-size: 10px;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 15px;
+}
+
+
+/* WATCH NAME */
+
+.details-box h2 {
+    font-family: 'Cinzel', serif;
+
+    color: #ffffff;
+
+    font-size: 35px;
+
+    margin: 10px 0 15px;
+}
+
+
+/* CATEGORY */
+
+.details-box h4 {
+    color: #999999;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+
+/* PRICE */
+
+.details-box h3 {
+    color: #d4af37;
+
+    font-size: 25px;
+
+    margin: 20px 0;
+}
+
+
+/* DESCRIPTION */
+
+.details-box #detailDescription {
+    color: #cccccc;
+
+    line-height: 1.8;
+
+    font-size: 13px;
+
+    margin-bottom: 30px;
+}
+
+
+/* CLOSE X */
+
+.details-box .close {
+    position: absolute;
+
+    top: 12px;
+    right: 20px;
+
+    background: transparent;
+
+    border: none;
+
+    color: #d4af37;
+
+    font-size: 35px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.details-box .close:hover {
+    color: #ffffff;
+
+    transform: rotate(90deg);
+}
+
+
+/* CLOSE BUTTON */
+
+.details-box button {
+    padding: 13px 35px;
+
+    background: transparent;
+
+    border: 1px solid #d4af37;
+
+    color: #d4af37;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.details-box button:hover {
+    background: #d4af37;
+
+    color: #000000;
+
+    transform: translateY(-2px);
+}
+
+
+/* ===============================
+   RESPONSIVE - TABLET
+   =============================== */
+
+@media (max-width: 1100px) {
+
+    .watch-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ===============================
+   RESPONSIVE - MOBILE
+   =============================== */
+
+@media (max-width: 650px) {
+
+    .watch-section {
+        padding: 80px 5%;
+    }
+
+    .category-title h2 {
+        font-size: 34px;
+    }
+
+    .category-title p {
+        font-size: 9px;
+        letter-spacing: 4px;
+    }
+
+    .watch-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .watch-image {
+        height: 400px;
+    }
+
+}
+
+
+/* ===============================
+   SMALL MOBILE
+   =============================== */
+
+@media (max-width: 400px) {
+
+    .category-title h2 {
+        font-size: 29px;
+    }
+
+    .watch-image {
+        height: 340px;
+    }
+
+    .watch-info {
+        padding: 22px;
+    }
+
+}

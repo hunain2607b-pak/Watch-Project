@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Time Vault - Men's Collection</title>
+
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= MEN ================= -->
+
+    <section id="men" class="watch-section">
+
+
+        <div class="category-title">
+
+            <p>TIME VAULT</p>
+
+            <h2>Men's Collection</h2>
+
+        </div>
+
+
+        <div class="watch-grid">
+
+
+            <!-- ================= WATCH 1 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/m1.jpg"
+                         alt="Time Vault Men's Watch">
+
+                    <span class="premium">
+                        PREMIUM
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Royal Chronograph</h3>
+
+                    <h4>PKR 500,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Royal Chronograph',
+                        'Men Collection',
+                        'PKR 500,000',
+                        'Automatic movement, Sapphire crystal, Stainless steel case, Genuine leather strap and 100m water resistance.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= WATCH 2 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/m2.jpg"
+                         alt="Time Vault Men's Watch">
+
+                    <span class="premium">
+                        LUXURY
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Imperial Black</h3>
+
+                    <h4>PKR 300,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Imperial Black',
+                        'Men Collection',
+                        'PKR 300,000',
+                        'Swiss-inspired automatic movement, Black stainless steel body, Sapphire glass, Premium steel bracelet and 100m water resistance.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= WATCH 3 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/m3.jpg"
+                         alt="Time Vault Men's Watch">
+
+                    <span class="premium">
+                        EXCLUSIVE
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Golden Executive</h3>
+
+                    <h4>PKR 250,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Golden Executive',
+                        'Men Collection',
+                        'PKR 250,000',
+                        'Luxury automatic mechanism, Gold-tone premium case, Sapphire crystal, Italian leather strap and precision chronograph.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= WATCH 4 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/m4.jpg"
+                         alt="Time Vault Men's Watch">
+
+                    <span class="premium">
+                        SIGNATURE
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Grand Master</h3>
+
+                    <h4>PKR 150,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Grand Master',
+                        'Men Collection',
+                        'PKR 150,000',
+                        'Signature luxury timepiece featuring automatic movement, sapphire crystal, premium steel case and handcrafted leather strap.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================================
+         DETAILS WINDOW
+         ================================================= -->
+
+
+    <div id="detailsModal" class="details-modal">
+
+
+        <div class="details-box">
+
+
+            <!-- CLOSE -->
+
+            <span class="close"
+                  onclick="closeDetails()">
+
+                &times;
+
+            </span>
+
+
+            <!-- BRAND -->
+
+            <p>TIME VAULT</p>
+
+
+            <!-- WATCH NAME -->
+
+            <h2 id="detailName">
+                Watch Name
+            </h2>
+
+
+            <!-- CATEGORY -->
+
+            <h4 id="detailCategory">
+                Men Collection
+            </h4>
+
+
+            <!-- PRICE -->
+
+            <h3 id="detailPrice">
+                PKR 000,000
+            </h3>
+
+
+            <!-- DESCRIPTION -->
+
+            <p id="detailDescription">
+
+                Watch description will appear here.
+
+            </p>
+
+
+            <!-- CLOSE BUTTON -->
+
+            <button onclick="closeDetails()">
+
+                CLOSE
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =================================================
+         JAVASCRIPT
+         ================================================= -->
+
+
+    <script>
+
+
+        function showDetails(
+            name,
+            category,
+            price,
+            description
+        ) {
+
+
+            document.getElementById(
+                "detailName"
+            ).innerText = name;
+
+
+            document.getElementById(
+                "detailCategory"
+            ).innerText = category;
+
+
+            document.getElementById(
+                "detailPrice"
+            ).innerText = price;
+
+
+            document.getElementById(
+                "detailDescription"
+            ).innerText = description;
+
+
+            document.getElementById(
+                "detailsModal"
+            ).classList.add("active");
+
+
+        }
+
+
+
+        function closeDetails() {
+
+
+            document.getElementById(
+                "detailsModal"
+            ).classList.remove("active");
+
+
+        }
+
+
+        /* Close when clicking outside the window */
+
+        document.getElementById(
+            "detailsModal"
+        ).addEventListener(
+            "click",
+            function(event) {
+
+
+                if (
+                    event.target === this
+                ) {
+
+                    closeDetails();
+
+                }
+
+
+            }
+        );
+
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Time Vault - Kids Collection</title>
+
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= KIDS ================= -->
+
+    <section id="kids" class="watch-section">
+
+
+        <div class="category-title">
+
+            <p>TIME VAULT</p>
+
+            <h2>Kids Collection</h2>
+
+        </div>
+
+
+        <div class="watch-grid">
+
+
+            <!-- ================= WATCH 1 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/k1.jpg"
+                         alt="Time Vault Kids Watch">
+
+                    <span class="premium">
+                        JUNIOR
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Junior Classic</h3>
+
+                    <h4>PKR 40,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Junior Classic',
+                        'Kids Collection',
+                        'PKR 40,000',
+                        'Premium junior smart watch with comfortable strap, durable case, reliable quartz movement and stylish classic dial.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= WATCH 2 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/k2.jpg"
+                         alt="Time Vault Kids Watch">
+
+                    <span class="premium">
+                        PREMIUM
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Young Royal</h3>
+
+                    <h4>PKR 15,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Young Royal',
+                        'Kids Collection',
+                        'PKR 15,000',
+                        'Premium youth collection watch with elegant design, comfortable bracelet, quartz movement and durable crystal.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= WATCH 3 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/k3.jpg"
+                         alt="Time Vault Kids Watch">
+
+                    <span class="premium">
+                        LUXURY
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Future Master</h3>
+
+                    <h4>PKR 25,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Future Master',
+                        'Kids Collection',
+                        'PKR 25,000',
+                        'Luxury junior timepiece featuring premium construction, comfortable strap and reliable precision quartz movement.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= WATCH 4 ================= -->
+
+            <div class="watch-card">
+
+                <div class="watch-image">
+
+                    <img src="Images and videos/k4.jpg"
+                         alt="Time Vault Kids Watch">
+
+                    <span class="premium">
+                        SIGNATURE
+                    </span>
+
+                </div>
+
+
+                <div class="watch-info">
+
+                    <p>TIME VAULT</p>
+
+                    <h3>Young Executive</h3>
+
+                    <h4>PKR 30,000</h4>
+
+
+                    <button onclick="showDetails(
+                        'Young Executive',
+                        'Kids Collection',
+                        'PKR 30,000',
+                        'Signature junior collection featuring premium case, elegant dial, comfortable bracelet and precision quartz mechanism.'
+                    )">
+
+                        VIEW DETAILS
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= DETAILS WINDOW ================= -->
+
+    <div id="detailsModal" class="details-modal">
+
+
+        <div class="details-box">
+
+
+            <span class="close"
+                  onclick="closeDetails()">
+
+                &times;
+
+            </span>
+
+
+            <p>TIME VAULT</p>
+
+
+            <h2 id="detailName"></h2>
+
+
+            <h4 id="detailCategory"></h4>
+
+
+            <h3 id="detailPrice"></h3>
+
+
+            <p id="detailDescription"></p>
+
+
+            <button onclick="closeDetails()">
+
+                CLOSE
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        function showDetails(
+            name,
+            category,
+            price,
+            description
+        ) {
+
+            document.getElementById(
+                "detailName"
+            ).innerText = name;
+
+
+            document.getElementById(
+                "detailCategory"
+            ).innerText = category;
+
+
+            document.getElementById(
+                "detailPrice"
+            ).innerText = price;
+
+
+            document.getElementById(
+                "detailDescription"
+            ).innerText = description;
+
+
+            document.getElementById(
+                "detailsModal"
+            ).classList.add("active");
+
+        }
+
+
+        function closeDetails() {
+
+            document.getElementById(
+                "detailsModal"
+            ).classList.remove("active");
+
+        }
+
+
+        /* Click outside to close */
+
+        document.getElementById(
+            "detailsModal"
+        ).addEventListener(
+            "click",
+            function(event) {
+
+                if (event.target === this) {
+
+                    closeDetails();
+
+                }
+
+            }
+        );
+
+    </script>
+
+
+</body>
+
+</html>
