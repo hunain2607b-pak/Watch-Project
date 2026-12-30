@@ -142,7 +142,7 @@
                 <input
                     type="text"
                     id="username"
-                    placeholder="Enter your username"
+                    placeholder="Enter Timevault"
                     autocomplete="username"
                     required
                 >
@@ -153,7 +153,7 @@
                 <input
                     type="password"
                     id="password"
-                    placeholder="Enter your password"
+                    placeholder="Enter Password 1234"
                     autocomplete="current-password"
                     required
                 >
@@ -179,9 +179,11 @@
             let username = document.getElementById("username").value.trim();
             let password = document.getElementById("password").value;
 
-            if (username === "" || password.trim() === "") {
+            if (username === "Timevault" && password.trim() === "1234") {
+                window.location.href = "home.html";
+            } else {
                 document.getElementById("error").innerText =
-                    "Please fill in both fields.";
+                    "Invalid username or password.";
                 return;
             }
 
